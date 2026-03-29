@@ -1,0 +1,18 @@
+{
+    "name": "custom/footer-text-plugin",
+    "description": "Footer text plugin",
+    "type": "shopware-platform-plugin",
+    "license": "MIT",
+    "autoload": {
+      "psr-4": {
+        "FooterTextPlugin\\": "src/"
+      }
+    },
+    "extra": {
+      "shopware-plugin-class": "FooterTextPlugin\\FooterTextPlugin",
+      "label": {
+        "de-DE": "Footer Text Plugin",
+        "en-GB": "Footer Text Plugin"
+      }
+    }
+  }
